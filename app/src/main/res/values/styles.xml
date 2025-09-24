@@ -1,0 +1,30 @@
+<resources>
+
+    <!-- Calculator Button Style -->
+    <style name="CalcButton" parent="Widget.Material3.Button">
+        <!-- Let GridLayout distribute widths equally -->
+        <item name="android:layout_width">65dp</item>
+        <item name="android:layout_height">65dp</item>
+        <item name="android:layout_margin">4dp</item>
+
+        <!-- Weight so each button takes equal space -->
+        <!-- Text styling -->
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:ellipsize">none</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:gravity">center</item>
+
+        <!-- Background -->
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.SciCalc.Button</item>
+    </style>
+
+    <!-- Proper ShapeAppearance style -->
+    <style name="Shape.SciCalc.Button" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>

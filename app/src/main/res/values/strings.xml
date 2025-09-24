@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Scientific Calculator</string>
+    <string name="exp">exp</string>
+    <string name="more">More</string>
+</resources>
